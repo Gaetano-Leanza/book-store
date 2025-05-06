@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notizblock</title>
+    <link rel="stylesheet" href="./styles/standard.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="icon" type="image/png" href="assets/icons/notizblock.png">
+
+</head>
+
+<body onload="loadFromLocalStorage(); renderNotes(); renderArchive(); renderTrashNotes();">
+
+    <h1>Notizblock</h1>
+
+    <h3>Titel</h3>
+    <input type="text" id="title_input_field">
+
+    <h3>Notiz</h3>
+    <input type="text" id="note_input_field">
+    <button class="buttons" onclick="addNote()">Notiz speichern</button>
+
+    <h2>Notizen</h2>
+    <div class="notes-container" id="notesContent"></div>
+
+    <h2>Archiv</h2>
+    <div class="archive-container" id="archiveContent"></div>
+
+    <h2>Papierkorb</h2>
+    <div class="trash-container" id="trashContent"></div>
+
+    <div id="customAlert" class="custom-alert hidden">
+        <p>Bitte beide Felder ausfüllen!</p>
+        <button onclick="closeAlert()">OK</button>
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
