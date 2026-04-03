@@ -4,39 +4,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Notizblock</title>
+    <title>Bookstore</title>
     <link rel="stylesheet" href="./styles/standard.css">
-    <link rel="stylesheet" href="./styles/style.css">
-    <link rel="icon" type="image/png" href="assets/icons/notizblock.png">
+    <link rel="stylesheet" href="./styles/sites.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" type="image/png" href="assets/icons/book.png">
 
 </head>
 
-<body onload="loadFromLocalStorage(); renderNotes(); renderArchive(); renderTrashNotes();">
+<body>
 
-    <h1>Notizblock</h1>
+  <header class="header">
+    <img src="assets/icons/bookwhite.png" class="logo" alt="Bookstore Logo">
+    <h1>BOOKSTORE - get your book here</h1>
+</header>
 
-    <h3>Titel</h3>
-    <input type="text" id="title_input_field">
+    <main>
+        <div class="book-container" id="bookContainer"></div>
 
-    <h3>Notiz</h3>
-    <input type="text" id="note_input_field">
-    <button class="buttons" onclick="addNote()">Notiz speichern</button>
+        <section id="customAlert" class="custom-alert hidden">
+          <p>Bitte beide Felder ausfüllen!</p>
+          <button onclick="closeAlert()">OK</button>
+        </section>
+        
+    </main>
+    
+    <footer class="footer">
+        <div class="foot-wrapper">
+          <div class="foot-left">
+            </a>
+            <a class="footer-icon hide-desktop-805" href="#">
+                <img src="assets/icons/bookwhite.png" class="logo" alt="Bookstore Logo">
+            </a>
+          </div>
+          <div class="foot-middle">
+            © 2025 BOOKSTORE. <br class="hide-desktop-805" />
+            Alle Rechte vorbehalten.
+          </p>
+            <p class="hide-mobile">
+              <a href="./sites/impressum.html" class="footer-href hide-mobile">Impressum</a> | 
+              <a href="./sites/datenschutz.html" class="footer-href hide-mobile">Datenschutz</a> | 
+              <a href="./sites/kontakt.html" class="footer-href hide-mobile">Kontakt</a> | 
+              <a href="./sites/AGB.html" class="footer-href hide-mobile">AGB</a>
+            </p>
+          </div>
+          <div class="foot-right">
+            <div class="social-media">
+              <a class="footer-icon" href="https://facebook.com">
+                <img src="assets/icons/facebook_white.png" alt="Facebook">
+              </a>
+              <a class="footer-icon" href="https://instagram.com">
+                <img src="assets/icons/instagram_white.png" alt="Instagram">
+              </a>
+              <a class="footer-icon" href="https://x.com">
+                <img src="assets/icons/twitter_white.png" alt="Twitter">
+              </a>
+            </div>
+            <div class="mobile-foot">
+              <a href="./sites/impressum.html" class="footer-href hide-desktop">Impressum</a>
+              <a href="./sites/datenschutz.html" class="footer-href hide-desktop">Datenschutz</a>
+            </div>
+          </div>
+        </div>
+    </footer>
 
-    <h2>Notizen</h2>
-    <div class="notes-container" id="notesContent"></div>
-
-    <h2>Archiv</h2>
-    <div class="archive-container" id="archiveContent"></div>
-
-    <h2>Papierkorb</h2>
-    <div class="trash-container" id="trashContent"></div>
-
-    <div id="customAlert" class="custom-alert hidden">
-        <p>Bitte beide Felder ausfüllen!</p>
-        <button onclick="closeAlert()">OK</button>
-    </div>
-
-    <script src="./script.js"></script>
-
+<script src="./scripts/templates.js"></script>>
+<script src="script.js"></script>
+<script src="./scripts/functions.js"></script>
 </body>
 </html>
